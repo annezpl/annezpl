@@ -1,4 +1,8 @@
-## Hi there 👋
+# Mirela programmer🔭
+
+oi, sou a mirela, espero muito poder aprender mais sobre esse meio da programacao, para que isso me ajuda futuramente na minha vida profissional, e isso 
+:)
+
 
 <!--
 **annezpl/annezpl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
